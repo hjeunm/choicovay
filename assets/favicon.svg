@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="kaya" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7C68E"/>
+      <stop offset="100%" stop-color="#C89B54"/>
+    </linearGradient>
+    <radialGradient id="blackStone" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#4A4843"/>
+      <stop offset="65%" stop-color="#1E1D1B"/>
+      <stop offset="100%" stop-color="#0E0D0C"/>
+    </radialGradient>
+    <radialGradient id="whiteStone" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F2ECE1"/>
+      <stop offset="100%" stop-color="#D7CEBF"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#kaya)" stroke="#8C6A38" stroke-width="2"/>
+  <path d="M20 10V54M44 10V54M10 20H54M10 44H54" stroke="#6E5229" stroke-width="1.5" stroke-opacity="0.55"/>
+  <circle cx="24" cy="24" r="12" fill="url(#blackStone)"/>
+  <circle cx="40" cy="40" r="12" fill="url(#whiteStone)" stroke="#BEB3A0" stroke-width="0.9"/>
+</svg>

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khóa học Cờ Vây Nhập Môn Online — Tự đi trọn ván 19×19 sau 4 buổi</title>
+  <meta name="description" content="Khóa học Cờ Vây Nhập Môn Online (12 buổi · Lớp nhỏ 6–10 học viên · Tối Thứ 4 & Thứ 7 hằng tuần · từ 15 tuổi trở lên). Thiết lập khung tư duy vững vàng — tự tay đi trọn một ván cờ 19×19 chỉ sau 4 buổi.">
+  <meta property="og:title" content="Khóa học Cờ Vây Nhập Môn Online — 361 Giao Điểm">
+  <meta property="og:description" content="Hiểu nguyên lý, tự tin chơi cờ vây. Lộ trình 12 buổi online, tự đi trọn ván 19×19 chỉ sau 4 buổi.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/scene-19x19.jpg">
+  <meta name="theme-color" content="#0D0C0B">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("covay_theme") === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#FAF7F2");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Trang chủ Cờ Vây Nhập Môn">
+        <img src="assets/favicon.svg" alt="Biểu tượng bàn cờ vây" class="brand-mark" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-title" id="brand-title">Cờ Vây Nhập Môn</span>
+        </span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#gia-tri">Bản chất</a></li>
+          <li><a href="#thoi-dai-ai">Thời đại AI</a></li>
+          <li><a href="#lo-trinh">Lộ trình</a></li>
+          <li><a href="#toi-la-ai">Tôi là ai</a></li>
+          <li><a href="#hoc-phi">Học phí</a></li>
+          <li class="nav-cta-mobile"><a href="#dang-ky">Đăng ký giữ chỗ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Chuyển sang giao diện sáng" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="12" y1="2" x2="12" y2="5"></line>
+            <line x1="12" y1="19" x2="12" y2="22"></line>
+            <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"></line>
+            <line x1="16.95" y1="16.95" x2="19.07" y2="19.07"></line>
+            <line x1="2" y1="12" x2="5" y2="12"></line>
+            <line x1="19" y1="12" x2="22" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"></line>
+            <line x1="16.95" y1="7.05" x2="19.07" y2="4.93"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-toggle-label" id="theme-toggle-label">Sáng</span>
+        </button>
+        <a href="#dang-ky" class="btn btn-outline-slim">Đăng ký</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Mở menu điều hướng">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-head editorial-frame">
+          <span class="chapter-kicker">Học cờ vây nhập môn online 12 buổi</span>
+          <h1>Hiểu nguyên lý, tự tin chơi cờ vây</h1>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="hero-visual-media">
+            <img src="assets/hero-goban.jpg" alt="Bàn cờ vây gỗ Kaya với quân đá đen và vỏ sò trắng dưới ánh sáng tĩnh lặng">
+          </div>
+        </figure>
+
+        <div class="hero-body editorial-frame">
+          <div class="hero-narrative">
+            <p>
+              Luật chơi cờ vây chỉ mất khoảng mười phút là có thể học xong, nhưng nếu chỉ nắm vài quy tắc rời rạc ấy thì rất khó để ngồi vào và đi trọn vẹn một ván cờ. Có lẽ vì vậy mà nhiều người mới bắt đầu thường cảm thấy e ngại như đang đứng trước một ngọn núi cao.
+            </p>
+            <p>
+              Khóa học này được xây dựng giúp người mới thiết lập khung tư duy vững vàng — tự tay đi trọn một ván cờ trên bàn chuẩn <strong>19×19</strong> từ nước mở màn đến lúc đếm đất chỉ sau <strong>4 buổi</strong>.
+            </p>
+          </div>
+
+          <p class="hero-meta-line">
+            Online · 12 buổi · Lớp nhỏ 6–10 học viên · Tối Thứ 4 &amp; Thứ 7 hằng tuần · Dành cho người từ 15 tuổi trở lên
+          </p>
+
+          <div class="hero-cta">
+            <a href="#hoc-phi" class="btn btn-primary">Xem học phí &amp; đăng ký</a>
+            <a href="#lo-trinh" class="text-link">Xem lộ trình 12 buổi <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="class-progress" id="class-progress" hidden>
+            <div class="class-progress-head">
+              <span>Tiến độ mở lớp gần nhất</span>
+              <span id="class-progress-count">0/6 học viên giữ chỗ</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="class-progress-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1 -->
+    <section class="section" id="gia-tri">
+      <div class="container">
+        <div class="editorial-frame js-reveal">
+          <div class="section-header">
+            <span class="section-num">01</span>
+            <h2>Cờ vây — Thú vui văn hóa trên 361 giao điểm</h2>
+          </div>
+
+          <div class="prose-stack">
+            <p>
+              Cờ vây là một thú vui văn hóa mà chỉ cần có bàn cờ và quân cờ là bạn đã có thể dễ dàng tận hưởng. Nếu chơi cờ vây qua Internet thì thậm chí cũng chẳng cần đến những dụng cụ ấy, bởi màn hình sẽ thay thế tất cả.
+            </p>
+            <p>
+              Trên bàn cờ vây có 361 giao điểm. Nối các điểm với nhau tạo thành đường, các đường đan cắt nhau mở ra không gian, và khi không gian ấy trải rộng sẽ hình thành nên cả một “cục diện”. Chơi cờ vây chính là đặt từng quân cờ vào cục diện ấy để tự do bày tỏ tư duy của mình. Một khi hiểu được những nguyên lý ẩn giấu trong không gian nơi quân cờ va chạm lẫn nhau, khung tư duy của bạn cũng sẽ theo đó mà được định hình.
+            </p>
+            <p>
+              Từ xưa tới nay chưa từng có hai ván cờ vây nào diễn ra giống hệt nhau. Cờ vây còn được gọi là <strong>thủ đàm</strong> — dùng tay đặt quân cờ để trò chuyện cùng nhau. So với nhiều môn thể thao khác, yếu tố may rủi trong cờ vây hầu như không đáng kể; con đường duy nhất để thu hẹp khoảng cách là sự rèn luyện bền bỉ, đảm bảo sự công bằng tuyệt đối và không có chỗ cho đường tắt hay mánh khóe. Khác với những trò chơi lấy việc tiêu diệt hay chiếu bí làm mục tiêu, cờ vây là trò chơi của sự tôn trọng lẫn nhau, đàm phán và thỏa hiệp trên từng ranh giới lãnh thổ — xét đến cùng, đó là trò chơi của sự <strong>cùng tồn tại</strong>.
+            </p>
+          </div>
+        </div>
+
+        <figure class="cinema-frame js-reveal">
+          <div class="cinema-frame-media">
+            <img src="assets/scene-thudam.jpg" alt="Cận cảnh bàn tay đặt quân cờ đen lên bàn gỗ Kaya trong ánh sáng tĩnh lặng" loading="lazy">
+          </div>
+          <figcaption class="cinema-caption">Nói chuyện trên 361 giao điểm</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="section section--scene" id="thoi-dai-ai">
+      <div class="container">
+        <div class="editorial-frame js-reveal">
+          <div class="section-header">
+            <span class="section-num">02</span>
+            <h2>Giá trị của cờ vây trong thời đại AI</h2>
+          </div>
+
+          <div class="prose-stack">
+            <p>
+              Khi xã hội càng tiến sâu vào thời đại chịu sự chi phối của trí tuệ nhân tạo (AI), năng lực tự suy nghĩ độc lập, nhân cách và chiều sâu cảm xúc của con người lại càng trở nên cấp thiết. Trong quá trình cân nhắc xem nên đặt quân ở đâu, năng lực suy luận được hình thành; khi phân tích ý đồ trong nước cờ của đối thủ, tư duy logic được mài giũa; và qua việc đọc hiểu cục diện toàn bàn, khả năng tập trung cùng sức sáng tạo sẽ không ngừng được nâng cao. Hơn thế nữa, đã là con người thì ai cũng có lúc mắc sai lầm: sai lầm của bản thân dạy ta biết khiêm tốn, còn sai lầm của đối thủ lại mở ra cơ hội — giúp ta biết điều chỉnh tâm trạng và rèn lòng kiên nhẫn không bỏ cuộc.
+            </p>
+            <p>
+              Trí tuệ nhân tạo có thể học hỏi để đánh bại con người trên bàn cờ, nhưng nó không bao giờ có được <strong>sự giác ngộ</strong> ẩn chứa bên trong cờ vây. Cũng giống như một môn nghệ thuật — dù AI có thể vẽ nên những bức tranh hay tạo ra những bản nhạc xuất sắc, con người vẫn tự tay cầm cọ và chơi đàn để cảm nhận vẻ đẹp và bày tỏ tâm hồn mình; trên bàn cờ vây cũng vậy, giá trị lớn nhất nằm ở nét thẩm mỹ và cảm xúc tinh tế khi hai bên trao đổi và đối đáp qua từng nước cờ.
+            </p>
+          </div>
+        </div>
+
+        <figure class="cinema-frame js-reveal">
+          <div class="cinema-frame-media">
+            <img src="assets/scene-ai-light.jpg" alt="Ánh nắng chiều chiếu qua bàn cờ vây gỗ Kaya cùng quân cờ Đen Trắng" loading="lazy">
+          </div>
+          <figcaption class="cinema-caption">Giá trị của cờ vây thời AI</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="section" id="phuong-phap">
+      <div class="container">
+        <div class="editorial-frame js-reveal">
+          <div class="section-header">
+            <span class="section-num">03</span>
+            <h2>Vượt qua giai đoạn vỡ lòng — Xây khung tư duy cân bằng hai bán cầu não</h2>
+          </div>
+
+          <div class="prose-stack">
+            <p>Vậy chúng ta nên học những nguyên lý ấy bằng cách nào?</p>
+            <p>
+              Phần lớn tài liệu nhập môn thường chỉ đơn thuần liệt kê các quy tắc và kỹ thuật cục bộ rồi thiên nặng về bài tập rời rạc, thiếu mạch liên kết hướng dẫn cách đánh cả một ván cờ. Cách học ấy khiến khung tư duy bị bó hẹp, không mở rộng được, nên người mới phải mất rất nhiều thời gian mới tiến tới được trình độ sơ cấp. Mà càng mắc kẹt lâu ở giai đoạn vỡ lòng, người học càng dễ nản chí và cảm thấy cờ vây thật khó khăn.
+            </p>
+            <p>
+              Khóa học này được thiết kế nhằm liên kết các phần lại với nhau, giúp bạn mở rộng độ sâu hiểu biết trong mối quan hệ đa chiều — nắm vững một nguyên lý xuyên suốt ở phần này để có thể áp dụng sang các phần khác. Xét cờ vây như một trò chơi tư duy, lộ trình học bồi dưỡng song song cả hai năng lực:
+            </p>
+          </div>
+
+          <div class="duality-list">
+            <div class="duality-row">
+              <span class="duality-label">
+                <span class="stone-dot stone-dot--black"></span>
+                <span>Não phải</span>
+              </span>
+              <p>Bồi dưỡng nhãn quan quan sát không gian toàn cục trên bàn cờ.</p>
+            </div>
+            <div class="duality-row">
+              <span class="duality-label">
+                <span class="stone-dot stone-dot--white"></span>
+                <span>Não trái</span>
+              </span>
+              <p>Rèn luyện năng lực phân tích một hoặc nhiều không gian cục bộ nhất định.</p>
+            </div>
+          </div>
+
+          <div class="prose-stack prose-stack--follow">
+            <p>
+              Ngay cả khi chạm tới những nội dung khó, mọi kiến thức vẫn được diễn giải dễ hiểu theo đúng góc nhìn của người mới bắt đầu. Có những phần bạn chỉ cần hiểu mang máng rồi bước tiếp cũng không sao — bởi một khi sức mạnh tư duy đủ vững, bạn sẽ tự nhiên “thẩm thấu” chúng lúc nào không hay.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="section section--scene" id="lo-trinh">
+      <div class="container">
+        <div class="editorial-frame js-reveal">
+          <div class="section-header">
+            <span class="section-num">04</span>
+            <h2>Lộ trình 12 buổi</h2>
+          </div>
+
+          <div class="prose-stack">
+            <p>
+              Hướng đến người mới từ <strong>15 tuổi trở lên</strong> <em>(học sinh THPT, sinh viên, người đi làm)</em> muốn học cờ vây một cách bài bản và vững chắc — theo lịch dự kiến vào <strong>tối Thứ 4 và tối Thứ 7 hằng tuần</strong> qua hình thức <strong>online</strong>, lớp nhỏ <strong>6–10 học viên</strong> <em>(bắt đầu khi có đủ 6 người đăng ký, tối đa 10 học viên để bảo đảm kèm sát và chữa ván trực tiếp)</em> — khóa học kéo dài <strong>12 buổi (6 tuần)</strong> được thiết kế gọn mạch theo từng chặng:
+            </p>
+          </div>
+
+          <div class="timeline-list">
+            <div class="timeline-row">
+              <div class="timeline-marker">Buổi 1–2</div>
+              <p>Làm quen với bàn cờ, nắm vững các quy tắc nền tảng và thực hành ngay trên bàn 9×9.</p>
+            </div>
+            <div class="timeline-row">
+              <div class="timeline-marker">Buổi 3</div>
+              <p>Bước lên bàn cờ chuẩn <strong>19×19</strong> qua ván đấu có hướng dẫn giữ nhịp, giúp làm quen tự nhiên với không gian 361 giao điểm.</p>
+            </div>
+            <div class="timeline-row timeline-row--milestone">
+              <div class="timeline-marker">Buổi 4</div>
+              <p>Tự tay đi trọn một ván cờ <strong>19×19</strong> đầu tiên, từ những nước mở màn cho đến lúc đếm đất trên OGS.</p>
+            </div>
+            <div class="timeline-row">
+              <div class="timeline-marker">Buổi 5–12</div>
+              <p>Rèn cách nhận diện điểm yếu, xử lý giao tranh, tư duy khai cuộc và hoàn tất ván cờ gọn gàng thông qua thực chiến trên bàn <strong>19×19</strong> hằng tuần.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="cinema-frame js-reveal">
+          <div class="cinema-frame-media">
+            <img src="assets/scene-19x19.jpg" alt="Toàn cảnh bàn cờ vây chuẩn 19×19 bằng gỗ Kaya trong thế khai cuộc hài hòa" loading="lazy">
+          </div>
+          <figcaption class="cinema-caption">Bàn thi đấu tiêu chuẩn 19×19</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 5 -->
+    <section class="section" id="ket-qua">
+      <div class="container">
+        <div class="editorial-frame js-reveal">
+          <div class="section-header">
+            <span class="section-num">05</span>
+            <h2>Học xong bạn đạt được gì?</h2>
+          </div>
+
+          <div class="prose-stack">
+            <p>Khép lại lộ trình <strong>12 buổi</strong>, những giá trị rõ ràng nhất bạn mang theo sau khóa học là:</p>
+          </div>
+
+          <div class="outcome-list">
+            <div class="outcome-row">
+              <span class="outcome-num">01</span>
+              <div class="outcome-body">
+                <h3>Tự do chơi trọn vẹn ván cờ 19×19</h3>
+                <p>Tự tin mở màn, xử lý các tình huống giao tranh phổ biến, kết thúc ván và tự đếm đất độc lập trên OGS — đạt nền tảng sơ cấp vững vàng <em>(khoảng <strong>18–15 kyu</strong> trên OGS)</em>.</p>
+              </div>
+            </div>
+
+            <div class="outcome-row">
+              <span class="outcome-num">02</span>
+              <div class="outcome-body">
+                <h3>Hình thành khung tư duy chuẩn</h3>
+                <p>Biết quan sát toàn cục thay vì chỉ nhìn cục bộ, hiểu nguyên lý sau mỗi nước đi và biết tự <em>phục kỳ</em> <em>(xem lại ván cờ)</em> để rút kinh nghiệm sau từng ván đấu.</p>
+              </div>
+            </div>
+
+            <div class="outcome-row">
+              <span class="outcome-num">03</span>
+              <div class="outcome-body">
+                <h3>Một thú vui trí tuệ lâu dài</h3>
+                <p>Sẵn sàng giao lưu, đánh cờ cùng bạn bè trong lớp hoặc kết nối với người chơi ở bất cứ đâu qua Internet.</p>
+              </div>
+            </div>
+          </div>
+
+          <p class="rank-note">
+            <strong>Đôi nét về cấp độ trong cờ vây:</strong> Người mới học thường bắt đầu từ <strong>30 kyu</strong>. Khi kỳ lực tăng dần, con số <strong>kyu</strong> sẽ giảm xuống về <strong>1 kyu</strong>, rồi tiếp tục lên bậc <strong>dan</strong> <em>(từ 1 dan đến 9 dan)</em>. Trên OGS, mốc <strong>18–15 kyu</strong> là ngưỡng bạn đã tự tin đánh trọn vẹn ván <strong>19×19</strong> độc lập; tiến tới khoảng <strong>12 kyu</strong> là khi ván cờ bắt đầu có chiến thuật và mục đích rõ ràng.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Tôi là ai -->
+    <section class="section section--scene" id="toi-la-ai">
+      <div class="container">
+        <div class="about-grid js-reveal">
+          <div class="instructor-head">
+            <div class="section-header">
+              <span class="section-num">06</span>
+              <h2>Tôi là ai</h2>
+            </div>
+
+            <div class="instructor-identity">
+              <h3 id="instructor-name">Nguyễn Minh Hiếu</h3>
+              <p class="instructor-role" id="instructor-role">Chụp ảnh · Làm phim · Cờ vây</p>
+            </div>
+          </div>
+
+          <div class="instructor-frame" id="instructor-photo-wrap">
+            <div class="instructor-seal" aria-hidden="true">
+              <span class="seal-stones">
+                <span class="stone-dot stone-dot--black"></span>
+                <span class="stone-dot stone-dot--white"></span>
+              </span>
+              <span class="seal-label">Thủ đàm · 361</span>
+            </div>
+            <img id="instructor-photo" alt="Chân dung Hiếu" hidden>
+          </div>
+
+          <div class="instructor-body">
+            <div class="prose-stack" id="instructor-paragraphs">
+              <p>
+                Mình là <strong>Hiếu</strong>, yêu thích chụp ảnh, làm phim và cờ vây — đặc biệt quan tâm đến việc phổ biến bộ môn này cùng những câu chuyện xoay quanh nó.
+              </p>
+              <p>
+                Mình từng mất <strong>hơn 1 năm</strong> tự mày mò mới đạt <strong>12 kyu</strong> <em>(chơi trọn ván 19×19 bài bản, kiểm soát thời gian tốt)</em>, nhưng khi có thầy hướng dẫn thì chỉ mất <strong>2 tháng</strong> để bật lên <strong>9 kyu</strong>. Sau này, lúc dạy lại cho cháu mình hay những người bạn, mình càng thấm thía cách thầy dạy tư duy thay vì sa vào cục bộ — và rút ra một điều: muốn giữ cờ vây thú vị với người mới, <strong>quãng đường tự vận hành được một ván 19×19 tiêu chuẩn phải ngắn nhất có thể</strong>, mà <strong>xây dựng tư duy trước chính là chìa khóa để đi nhanh</strong>.
+              </p>
+              <p>
+                Đó cũng là lý do khóa học <strong>12 buổi</strong> này được chắt lọc đúng vào phần lõi cần thiết nhất — để bạn không phải đi vòng vèo nhiều tháng trời như mình trước đây, mà sớm chạm tới niềm vui trọn vẹn trên bàn cờ lớn.
+              </p>
+            </div>
+
+            <dl class="instructor-meta" id="instructor-details">
+              <div class="instructor-meta-row">
+                <dt>Trình độ</dt>
+                <dd>2d Fox / Tygem · 2 kyu OGS</dd>
+              </div>
+              <div class="instructor-meta-row">
+                <dt>Định hướng</dt>
+                <dd>Lên bàn 19×19 sớm, học qua nguyên lý &amp; phục kỳ</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="instructor-contacts" id="instructor-contacts">
+            <span class="instructor-contacts-label">Liên hệ trực tiếp</span>
+            <div class="contact-chip-list">
+              <a class="contact-chip is-placeholder" data-contact="facebook" aria-disabled="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+                <span class="contact-chip-text">Facebook</span>
+              </a>
+              <a class="contact-chip is-placeholder" data-contact="instagram" aria-disabled="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span class="contact-chip-text">Instagram</span>
+              </a>
+              <a class="contact-chip is-placeholder" data-contact="zalo" aria-disabled="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span class="contact-chip-text">Zalo</span>
+              </a>
+              <a class="contact-chip is-placeholder" data-contact="phone" aria-disabled="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span class="contact-chip-text">SĐT: Đang cập nhật</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7 -->
+    <section class="section" id="hoc-phi">
+      <div class="container">
+        <div class="editorial-frame js-reveal">
+          <div class="section-header">
+            <span class="section-num">07</span>
+            <h2>Học phí và ưu đãi khóa đầu tiên</h2>
+          </div>
+
+          <div class="prose-stack">
+            <p>
+              Cờ vây vốn là thú vui văn hóa lành mạnh có thể gắn bó lâu dài với chi phí tối thiểu. Mức học phí trọn khóa <strong>12 buổi</strong> được niêm yết như sau:
+            </p>
+          </div>
+
+          <div class="pricing-list">
+            <article class="pricing-item pricing-item--featured">
+              <div class="pricing-meta">
+                <span class="pricing-phase">Ưu đãi khóa đầu tiên <em>(giảm 50%)</em></span>
+                <p class="pricing-note">Áp dụng cho trọn khóa 12 buổi <em>(tối đa 10 học viên)</em></p>
+              </div>
+              <div class="pricing-figure">
+                <span class="price-current">900.000đ</span>
+                <span class="price-sub">
+                  <span class="price-old">1.800.000đ</span>
+                  <span class="price-badge">Giảm 50%</span>
+                </span>
+              </div>
+            </article>
+
+            <article class="pricing-item">
+              <div class="pricing-meta">
+                <span class="pricing-phase pricing-phase--muted">Học phí tiêu chuẩn</span>
+                <p class="pricing-note">Mức học phí niêm yết trọn khóa 12 buổi</p>
+              </div>
+              <div class="pricing-figure">
+                <span class="price-current price-current--muted">1.800.000đ</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="pricing-action">
+            <a href="#dang-ky" class="btn btn-primary">Giữ chỗ ưu đãi 50%</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8 -->
+    <section class="section section--scene" id="dang-ky">
+      <div class="container">
+        <div class="js-reveal">
+          <div class="section-header">
+            <span class="section-num">08</span>
+            <h2>Cách đăng ký tham gia</h2>
+          </div>
+
+          <div class="register-grid">
+            <div class="prep-editorial">
+              <div class="prep-list">
+                <article class="prep-item">
+                  <span class="prep-step-label">Bước 1 · Giữ chỗ</span>
+                  <h3>Tạo tài khoản OGS &amp; giữ chỗ</h3>
+                  <p>
+                    Tự tạo tài khoản miễn phí trên <strong>OGS</strong> (<code>online-go.com</code>) và điền thông tin giữ chỗ ở biểu mẫu bên cạnh <em>(Họ tên, nhóm độ tuổi, SĐT/Zalo và tên tài khoản OGS — có thể bổ sung OGS sau)</em>. Lớp giới hạn <strong>tối đa 10 học viên và sẽ bắt đầu khi có đủ 6 người đăng ký</strong>.
+                  </p>
+                </article>
+
+                <article class="prep-item">
+                  <span class="prep-step-label">Bước 2 · Xác nhận &amp; học phí</span>
+                  <h3>Nhắn tin vào nhóm lớp</h3>
+                  <p>
+                    Nhắn tin xác nhận để được thêm vào nhóm lớp. Thông tin chuyển khoản học phí ưu đãi <strong>900.000đ</strong> và lịch khai giảng sẽ được thông báo trực tiếp trong nhóm ngay khi đủ học viên.
+                  </p>
+                </article>
+              </div>
+
+              <p class="closing-statement">
+                Hy vọng khóa học này sẽ trở thành bước ngoặt nhẹ nhàng và vững chắc giúp bạn bước vào thế giới của 361 giao điểm, thiết lập khung tư duy chuẩn và tận hưởng trọn vẹn niềm vui của cờ vây.
+              </p>
+            </div>
+
+            <div class="form-panel">
+              <h3>Đăng ký tham gia khóa học — 900.000đ / 12 buổi</h3>
+              <p class="form-subtitle">
+                Lịch dự kiến: Tối Thứ 4 &amp; tối Thứ 7 hằng tuần · Online · Lớp 6–10 học viên (khai giảng khi đủ 6 người đăng ký) · Từ 15 tuổi trở lên.
+              </p>
+
+              <form id="register-form" novalidate>
+                <div class="form-group">
+                  <label for="reg-name">Họ và tên *</label>
+                  <input type="text" id="reg-name" name="name" class="form-control" placeholder="Ví dụ: Nguyễn Minh Anh" required>
+                  <div class="form-error" id="err-name" aria-live="polite"></div>
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-age">Nhóm độ tuổi *</label>
+                  <select id="reg-age" name="ageGroup" class="form-control" required>
+                    <option value="">-- Chọn nhóm độ tuổi --</option>
+                    <option value="Học sinh THPT (15–18 tuổi)">Học sinh THPT (15–18 tuổi)</option>
+                    <option value="Sinh viên">Sinh viên</option>
+                    <option value="Người đi làm">Người đi làm</option>
+                  </select>
+                  <div class="form-error" id="err-age" aria-live="polite"></div>
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-contact">SĐT / Zalo hoặc Email liên hệ *</label>
+                  <input type="text" id="reg-contact" name="contact" class="form-control" placeholder="Ví dụ: 09xx xxx xxx hoặc ten@email.com" required>
+                  <div class="form-error" id="err-contact" aria-live="polite"></div>
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-ogs">Tên tài khoản OGS (online-go.com)</label>
+                  <input type="text" id="reg-ogs" name="ogsAccount" class="form-control" placeholder="Ví dụ: minhanh_go (hoặc bổ sung sau)">
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-note">Kinh nghiệm hiện tại / Ghi chú (không bắt buộc)</label>
+                  <textarea id="reg-note" name="note" class="form-control" placeholder="Ví dụ: Chưa biết luật / Đã từng xem qua nhưng chưa tự đánh trọn ván 19×19..."></textarea>
+                </div>
+
+                <button type="submit" id="reg-submit" class="btn btn-primary btn-full">
+                  Giữ chỗ ưu đãi 50%
+                </button>
+              </form>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+              <div id="contact-channels" class="contact-channels" hidden></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Khóa học Cờ Vây Nhập Môn Online</div>
+        <div class="footer-meta">12 buổi · Tối Thứ 4 &amp; Thứ 7 hằng tuần · Lớp 6–10 học viên (khai giảng khi đủ 6 người đăng ký) · Từ 15 tuổi trở lên</div>
+      </div>
+      <div class="footer-links">
+        <a href="#gia-tri">Bản chất</a>
+        <a href="#lo-trinh">Lộ trình</a>
+        <a href="#toi-la-ai">Tôi là ai</a>
+        <a href="#hoc-phi">Học phí</a>
+        <a href="#dang-ky">Đăng ký</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
